@@ -1,0 +1,3 @@
+Welcome to the mejorandogit wiki!
+
+Instale xampp...
